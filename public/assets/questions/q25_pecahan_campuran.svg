@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 185" fill="none">
+  <rect width="540" height="185" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="270" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">PENJUMLAHAN PECAHAN CAMPURAN</text>
+
+  <!-- 2 1/5 -->
+  <rect x="26" y="48" width="218" height="110" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="40" y="64" width="54" height="40" rx="6" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.5"/>
+  <text x="67" y="89" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="102" y="64" width="54" height="40" rx="6" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.5"/>
+  <text x="129" y="89" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">1</text>
+  <!-- 1/5 bar -->
+  <g transform="translate(166, 64)">
+    <rect x="0" y="0" width="13" height="40" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.2"/>
+    <rect x="13" y="0" width="13" height="40" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+    <rect x="26" y="0" width="13" height="40" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+    <rect x="39" y="0" width="13" height="40" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+    <rect x="52" y="0" width="13" height="40" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.2"/>
+  </g>
+  <text x="135" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" font-weight="800" fill="#1E3A8A">2 1/5</text>
+
+  <!-- Plus -->
+  <text x="270" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="800" fill="#334155">+</text>
+
+  <!-- 1 2/5 -->
+  <rect x="296" y="48" width="218" height="110" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+  <rect x="332" y="64" width="58" height="40" rx="6" fill="#10B981" stroke="#065F46" stroke-width="1.5"/>
+  <text x="361" y="89" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">1</text>
+  <!-- 2/5 bar -->
+  <g transform="translate(404, 64)">
+    <rect x="0" y="0" width="15" height="40" fill="#10B981" stroke="#065F46" stroke-width="1.2"/>
+    <rect x="15" y="0" width="15" height="40" fill="#10B981" stroke="#065F46" stroke-width="1.2"/>
+    <rect x="30" y="0" width="15" height="40" fill="#FFFFFF" stroke="#065F46" stroke-width="1.2"/>
+    <rect x="45" y="0" width="15" height="40" fill="#FFFFFF" stroke="#065F46" stroke-width="1.2"/>
+    <rect x="60" y="0" width="15" height="40" fill="#FFFFFF" stroke="#065F46" stroke-width="1.2"/>
+  </g>
+  <text x="405" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" font-weight="800" fill="#065F46">1 2/5</text>
+</svg>

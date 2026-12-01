@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" fill="none">
+  <rect width="520" height="190" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="260" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">PEMBAGIAN BUAH SAMA BANYAK KE KANTONG PLASTIK</text>
+
+  <!-- Apel -->
+  <rect x="34" y="50" width="135" height="115" rx="12" fill="#FFF1F2" stroke="#F43F5E" stroke-width="2"/>
+  <circle cx="101" cy="92" r="20" fill="#EF4444" stroke="#B91C1C" stroke-width="2"/>
+  <path d="M101 72 C104 64, 112 64, 112 70 C108 74, 103 74, 101 72 Z" fill="#22C55E"/>
+  <text x="101" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#9F1239">30 Apel</text>
+
+  <!-- Jeruk -->
+  <rect x="192" y="50" width="135" height="115" rx="12" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  <circle cx="259" cy="92" r="20" fill="#FB923C" stroke="#C2410C" stroke-width="2"/>
+  <circle cx="259" cy="73" r="3" fill="#15803D"/>
+  <text x="259" y="138" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#9A3412">45 Jeruk</text>
+
+  <!-- Arrow -->
+  <path d="M338 108 L364 108 M357 101 L364 108 L357 115" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Kantong Plastik -->
+  <rect x="374" y="50" width="114" height="115" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <path d="M407 78 L455 78 L460 122 L402 122 Z" fill="#93C5FD" stroke="#1D4ED8" stroke-width="2"/>
+  <path d="M417 78 C417 64, 445 64, 445 78" stroke="#1D4ED8" stroke-width="2.5" fill="none"/>
+  <text x="431" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#1E3A8A">?</text>
+  <text x="431" y="144" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">Kantong Terbanyak</text>
+</svg>

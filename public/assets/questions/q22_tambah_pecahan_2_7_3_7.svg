@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 185" fill="none">
+  <rect width="560" height="185" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="280" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">PENJUMLAHAN PECAHAN BERPENYEBUT SAMA</text>
+
+  <!-- Bar 1: 2/7 -->
+  <g transform="translate(26, 54)">
+    <rect x="0" y="0" width="32" height="54" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.8"/>
+    <rect x="32" y="0" width="32" height="54" fill="#3B82F6" stroke="#1E3A8A" stroke-width="1.8"/>
+    <rect x="64" y="0" width="32" height="54" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.8"/>
+    <rect x="96" y="0" width="32" height="54" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.8"/>
+    <rect x="128" y="0" width="32" height="54" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.8"/>
+    <rect x="160" y="0" width="32" height="54" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.8"/>
+    <rect x="192" y="0" width="32" height="54" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="1.8"/>
+    <text x="112" y="80" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#1D4ED8">2/7</text>
+  </g>
+
+  <!-- Plus -->
+  <text x="280" y="89" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="800" fill="#334155">+</text>
+
+  <!-- Bar 2: 3/7 -->
+  <g transform="translate(310, 54)">
+    <rect x="0" y="0" width="32" height="54" fill="#10B981" stroke="#065F46" stroke-width="1.8"/>
+    <rect x="32" y="0" width="32" height="54" fill="#10B981" stroke="#065F46" stroke-width="1.8"/>
+    <rect x="64" y="0" width="32" height="54" fill="#10B981" stroke="#065F46" stroke-width="1.8"/>
+    <rect x="96" y="0" width="32" height="54" fill="#FFFFFF" stroke="#065F46" stroke-width="1.8"/>
+    <rect x="128" y="0" width="32" height="54" fill="#FFFFFF" stroke="#065F46" stroke-width="1.8"/>
+    <rect x="160" y="0" width="32" height="54" fill="#FFFFFF" stroke="#065F46" stroke-width="1.8"/>
+    <rect x="192" y="0" width="32" height="54" fill="#FFFFFF" stroke="#065F46" stroke-width="1.8"/>
+    <text x="112" y="80" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#047857">3/7</text>
+  </g>
+
+  <text x="280" y="164" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Berapa bagian terarsir seluruhnya dari 7 bagian sama besar?</text>
+</svg>

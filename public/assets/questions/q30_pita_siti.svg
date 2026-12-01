@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 185" fill="none">
+  <rect width="540" height="185" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="270" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">PANJANG PITA SITI SELURUHNYA</text>
+
+  <!-- Ruler / 1 meter reference bar divided into 5 -->
+  <g transform="translate(45, 58)">
+    <!-- Ribbon 1: 2/5 m -->
+    <rect x="0" y="0" width="180" height="34" rx="6" fill="#EC4899" stroke="#9D174D" stroke-width="2"/>
+    <text x="90" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Pita Awal: 2/5 meter</text>
+
+    <!-- Plus -->
+    <text x="198" y="24" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20" font-weight="800" fill="#334155">+</text>
+
+    <!-- Ribbon 2: 1/5 m -->
+    <rect x="216" y="0" width="110" height="34" rx="6" fill="#8B5CF6" stroke="#5B21B6" stroke-width="2"/>
+    <text x="271" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Beli: 1/5 m</text>
+
+    <!-- Equals ? -->
+    <text x="355" y="23" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" font-weight="800" fill="#334155">=</text>
+    <rect x="378" y="0" width="72" height="34" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="414" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="800" fill="#B45309">? m</text>
+  </g>
+
+  <!-- Ruler scale underneath -->
+  <g transform="translate(45, 118)">
+    <line x1="0" y1="0" x2="450" y2="0" stroke="#64748B" stroke-width="2"/>
+    <line x1="0" y1="-6" x2="0" y2="6" stroke="#64748B" stroke-width="2"/>
+    <line x1="90" y1="-5" x2="90" y2="5" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="180" y1="-5" x2="180" y2="5" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="270" y1="-5" x2="270" y2="5" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="360" y1="-5" x2="360" y2="5" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="450" y1="-6" x2="450" y2="6" stroke="#64748B" stroke-width="2"/>
+    <text x="0" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">0</text>
+    <text x="90" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">1/5</text>
+    <text x="180" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">2/5</text>
+    <text x="270" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">3/5</text>
+    <text x="360" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">4/5</text>
+    <text x="450" y="22" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">1 meter</text>
+  </g>
+</svg>

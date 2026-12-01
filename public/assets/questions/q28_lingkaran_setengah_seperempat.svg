@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 190" fill="none">
+  <rect width="500" height="190" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="250" y="28" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">DIAGRAM LINGKARAN PECAHAN</text>
+
+  <!-- Circle 1: 1/2 -->
+  <circle cx="135" cy="96" r="46" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2.5"/>
+  <path d="M135 50 A46 46 0 0 1 135 142 Z" fill="#3B82F6"/>
+  <line x1="135" y1="50" x2="135" y2="142" stroke="#1E3A8A" stroke-width="2"/>
+  <circle cx="135" cy="96" r="46" fill="none" stroke="#1E3A8A" stroke-width="2.5"/>
+  <text x="135" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#1D4ED8">1/2</text>
+
+  <!-- Plus -->
+  <text x="228" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="800" fill="#334155">+</text>
+
+  <!-- Circle 2: 1/4 -->
+  <circle cx="315" cy="96" r="46" fill="#FFFFFF" stroke="#065F46" stroke-width="2.5"/>
+  <path d="M315 96 L315 50 A46 46 0 0 1 361 96 Z" fill="#10B981"/>
+  <line x1="315" y1="50" x2="315" y2="142" stroke="#065F46" stroke-width="2"/>
+  <line x1="269" y1="96" x2="361" y2="96" stroke="#065F46" stroke-width="2"/>
+  <circle cx="315" cy="96" r="46" fill="none" stroke="#065F46" stroke-width="2.5"/>
+  <text x="315" y="166" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#047857">1/4</text>
+
+  <!-- Equals ? -->
+  <text x="395" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="24" font-weight="800" fill="#334155">=</text>
+  <circle cx="442" cy="96" r="28" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="442" y="104" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" font-weight="800" fill="#B45309">?</text>
+</svg>

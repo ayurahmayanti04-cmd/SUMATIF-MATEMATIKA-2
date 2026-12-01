@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" fill="none">
+  <rect width="520" height="190" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="260" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">KARTU BILANGAN CACAH</text>
+
+  <!-- Digit 7 (Highlighted) -->
+  <rect x="64" y="54" width="68" height="76" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+  <text x="98" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="40" font-weight="800" fill="#1D4ED8">7</text>
+
+  <!-- Digit 4 -->
+  <rect x="144" y="54" width="68" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="178" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="40" font-weight="800" fill="#1E293B">4</text>
+
+  <!-- Dot separator -->
+  <circle cx="230" cy="112" r="5" fill="#1E293B"/>
+
+  <!-- Digit 8 -->
+  <rect x="248" y="54" width="68" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="282" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="40" font-weight="800" fill="#1E293B">8</text>
+
+  <!-- Digit 2 -->
+  <rect x="328" y="54" width="68" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="362" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="40" font-weight="800" fill="#1E293B">2</text>
+
+  <!-- Digit 5 -->
+  <rect x="408" y="54" width="68" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="442" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="40" font-weight="800" fill="#1E293B">5</text>
+
+  <!-- Pointer under 7 -->
+  <path d="M98 136 L98 148" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="46" y="150" width="160" height="28" rx="8" fill="#2563EB"/>
+  <text x="126" y="169" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Nilai angka 7 = ...?</text>
+</svg>

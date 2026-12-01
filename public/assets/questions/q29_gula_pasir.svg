@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" fill="none">
+  <rect width="520" height="190" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="260" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">PEMAKAIAN GULA PASIR IBU</text>
+
+  <!-- Bag 3/4 kg -->
+  <rect x="44" y="50" width="150" height="114" rx="12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="92" y="68" width="54" height="54" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="119" y="99" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="13" font-weight="800" fill="#1D4ED8">GULA</text>
+  <text x="119" y="146" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#1E3A8A">Beli: 3/4 kg</text>
+
+  <!-- Minus -->
+  <text x="228" y="114" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="26" font-weight="800" fill="#E11D48">−</text>
+
+  <!-- Used 1/4 kg -->
+  <rect x="262" y="50" width="150" height="114" rx="12" fill="#FFF1F2" stroke="#F43F5E" stroke-width="2"/>
+  <rect x="306" y="76" width="62" height="40" rx="10" fill="#FDA4AF" stroke="#BE123C" stroke-width="2"/>
+  <text x="337" y="101" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="11" font-weight="800" fill="#881337">BUAT KUE</text>
+  <text x="337" y="146" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="15" font-weight="800" fill="#9F1239">Pakai: 1/4 kg</text>
+
+  <!-- Sisa ? -->
+  <text x="444" y="112" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20" font-weight="800" fill="#334155">= ?</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 190" fill="none">
+  <rect width="500" height="190" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="250" y="30" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">POHON FAKTOR BILANGAN 84</text>
+
+  <!-- Root node 84 -->
+  <circle cx="250" cy="68" r="24" fill="#2563EB" stroke="#1E40AF" stroke-width="2.5"/>
+  <text x="250" y="75" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">84</text>
+
+  <!-- Branches -->
+  <line x1="234" y1="86" x2="180" y2="120" stroke="#64748B" stroke-width="2.5"/>
+  <line x1="266" y1="86" x2="320" y2="120" stroke="#64748B" stroke-width="2.5"/>
+
+  <!-- Left unknown prime -->
+  <circle cx="170" cy="136" r="22" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="170" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" font-weight="800" fill="#1D4ED8">?</text>
+
+  <!-- Right unknown -->
+  <circle cx="330" cy="136" r="22" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="330" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="18" font-weight="800" fill="#B45309">?</text>
+
+  <text x="250" y="175" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Tentukan faktorisasi prima dari bilangan 84</text>
+</svg>
